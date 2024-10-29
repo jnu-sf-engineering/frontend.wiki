@@ -26,3 +26,13 @@ Merge Commit 명은 아래와 같이 설정합니다.
 Merge Commit 예시)
 
 feat: 로그인 페이지 화면 구현 (#25)
+
+# 커밋 컨벤션
+
+- feat : 새로운 기능 추가
+- fix : 버그 수정
+- docs : 문서의 수정
+- style : 코드 수정 없이 들여쓰기, 세미콜론 등 코드 스타일만 변경
+- refactor : 코드 리팩토링
+- test : test 코드 관련
+- chore : 설정 변경 및 새로운 라이브러리 설치 등
